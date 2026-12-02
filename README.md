@@ -64,5 +64,98 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flyability is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/flyability
+Flyability designs and manufactures collision‑tolerant drones for confined‑space inspection across industries such as oil & gas, maritime, power generation, chemicals, mining, and infrastructure. Their Elios drone platform enables safe, fast, and cost‑effective inspections in hazardous environments without risking equipment or personnel, offering payload options for gas detection, thermal imaging, and more. The company provides training, support, and a global reseller network to help customers deploy autonomous inspection solutions.
+
+**Areas:** Drone · Inspection · Safety · Industrial · ConfinedSpace
+
+## Flyability on APIs.io
+
+Everything profiled for Flyability is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flyability/](https://apis.io/providers/flyability/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Flyability API](https://apis.io/apis/flyability/flyability-api/) — Flyability API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Flyability API Rules](https://apis.io/rules/flyability/flyability-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Flyability Domain Security](https://apis.io/security/flyability/flyability-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.flyability.com)
+- [Getting started](https://knowledge.flyability.com/getting-started)
+- [Support](https://www.flyability.com/support)
+- [Blog](https://www.flyability.com/blog/ndt)
+- [Terms of service](https://www.flyability.com/terms-of-use)
+- [Privacy policy](https://www.flyability.com/privacy-policy)
+- [GitHub](https://github.com/Flyability)
+
+## API Evangelist rating
+
+**Kin Score 35.1** — thin · rubric 0.27.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 33.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 21.1 |
+
+**Agent readiness 20.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flyability/](https://apis.io/providers/flyability/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Flyability: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/flyability/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
